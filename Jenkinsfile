@@ -6,17 +6,17 @@ pipeline{
         maven 'mymaven'
     }
     stages{
-        stage('Checkout code from GitHub'){
+        stage('Checkout code'){
             steps{
                 git 'https://github.com/Sonal0409/DevOpsCodeDemo.git'
             }
     }
-    stage('Compile the code'){
+    stage('Compile code'){
         steps{
             sh 'mvn compile'
         }
     }
-     stage('Review the code'){
+     stage('Review code'){
         steps{
             sh 'mvn pmd:pmd'
         }
